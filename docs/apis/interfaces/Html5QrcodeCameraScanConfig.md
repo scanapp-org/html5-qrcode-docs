@@ -2,7 +2,7 @@
 sidebar_position: 3
 ---
 
-[html5-qrcode](../) / Html5QrcodeCameraScanConfig
+[html5-qrcode](../readme.md) / Html5QrcodeCameraScanConfig
 
 # Interface: Html5QrcodeCameraScanConfig
 

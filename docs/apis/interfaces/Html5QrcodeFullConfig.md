@@ -2,7 +2,7 @@
 sidebar_position: 2
 ---
 
-[html5-qrcode](../) / Html5QrcodeFullConfig
+[html5-qrcode](../readme.md) / Html5QrcodeFullConfig
 
 # Interface: Html5QrcodeFullConfig
 

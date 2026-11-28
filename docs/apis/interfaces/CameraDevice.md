@@ -2,7 +2,7 @@
 sidebar_position: 4
 ---
 
-[html5-qrcode](../) /  CameraDevice
+[html5-qrcode](../readme.md) /  CameraDevice
 
 # Interface: CameraDevice
 

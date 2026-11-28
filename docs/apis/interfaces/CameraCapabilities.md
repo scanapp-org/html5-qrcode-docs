@@ -2,7 +2,7 @@
 sidebar_position: 5
 ---
 
-[html5-qrcode](../) / CameraCapabilities
+[html5-qrcode](../readme.md) / CameraCapabilities
 
 # Interface: CameraCapabilities
 

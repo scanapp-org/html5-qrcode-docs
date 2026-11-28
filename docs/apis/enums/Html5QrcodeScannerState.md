@@ -2,7 +2,7 @@
 sidebar_position: 1
 ---
 
-[html5-qrcode](../) / Html5QrcodeScannerState
+[html5-qrcode](../readme.md) / Html5QrcodeScannerState
 
 # Enumeration: Html5QrcodeScannerState
 

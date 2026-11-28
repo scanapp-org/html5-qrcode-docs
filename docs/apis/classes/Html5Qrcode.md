@@ -2,7 +2,7 @@
 sidebar_position: 1
 ---
 
-[html5-qrcode](../) / Html5Qrcode
+[html5-qrcode](../readme.md) / Html5Qrcode
 
 # Class: Html5Qrcode
 

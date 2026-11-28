@@ -2,7 +2,7 @@
 sidebar_position: 3
 ---
 
-[html5-qrcode](../) / Html5QrcodeSupportedFormats
+[html5-qrcode](../readme.md) / Html5QrcodeSupportedFormats
 
 # Enumeration: Html5QrcodeSupportedFormats
 
